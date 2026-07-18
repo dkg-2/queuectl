@@ -320,7 +320,7 @@ queuectl worker stop
 
 ## CLI Demo
 
-> A video recording of the CLI demo is available at: [Drive Link - TBD]
+> A video recording of the CLI demo is available at: [Drive Link](https://drive.google.com/file/d/1Ti_DZbP7oX9H8AgRqljx81Hp6ckqs4ZA/view?usp=drive_link)
 
 ---
 
